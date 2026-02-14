@@ -3,7 +3,6 @@ package Classes;
 import Interfaces.Identifiable;
 
 import java.time.LocalDate;
-import java.util.Locale;
 import java.util.UUID;
 
 public class Review implements Identifiable{
